@@ -1,1 +1,1 @@
-/* В этом файле будут храниться все значения переменных в исходном состоянии, а так же их изменения в зависимости от ширины устройства */
+ :root{--content-width:clamp(375px,48.65vw,700px);--font-main:Inter,sans-serif;--font-accent:PressStart2P,fantasy;--background:#fff;--accent:#000;--heart:#ff0000;--label-stroke:#fff}
